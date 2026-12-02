@@ -17,4 +17,4 @@
 - `src/composant/` : Grid, Cell, CellState (+ Alive, Dead, ObstacleAlive, ObstacleDead),
                      Topology (+ Bounded, Toroidal), Position, Pattern
 
-Dépendances : interface → service → composant (jamais l'inverse).
+Dépendances : composant → service → interface (jamais l'inverse).
