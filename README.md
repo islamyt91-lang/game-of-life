@@ -7,8 +7,8 @@
 
 ## state 
 
-- day : 30/11/2026 
-    done with interface couche ( islam part ).
+- day : 30/11/2026
+    done with composant couche ( islam part ).
 
 ## Architecture (3 couches)
 - `src/interface/` : Application, Config, Mode, View, ConsoleView, SfmlView
