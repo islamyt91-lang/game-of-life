@@ -1,16 +1,24 @@
 #ifndef PATTERNLIBRARY_H
 #define PATTERNLIBRARY_H
 
-// Couche SERVICE — PatternLibrary
-// Rôle : Associe une touche clavier à un motif (glider, blinker...).
-//
-// À implémenter (voir diagramme de classes) :
-//   - patterns : std::map<char, Pattern>
-//   const Pattern& get(char key) const
-//   bool has(char key) const
+#include <map>
+#include "Pattern.h"
 
+// Couche SERVICE — PatternLibrary (bonus)
+// Associe une touche clavier à un motif pré-programmé.
+// Touches par défaut :
+//   g = glider, b = blinker, c = block (carré), t = toad, l = LWSS (vaisseau)
 class PatternLibrary {
-    // TODO
+public:
+    PatternLibrary();   // remplit la bibliothèque avec les motifs par défaut
+
+    void add(char key, Pattern pattern);   // ajoute ou remplace un motif
+    bool has(char key) const;
+    const Pattern& get(char key) const;    // lève std::out_of_range si absent
+    const std::map<char, Pattern>& getAll() const;
+
+private:
+    std::map<char, Pattern> patterns;
 };
 
 #endif // PATTERNLIBRARY_H

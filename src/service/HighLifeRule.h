@@ -1,14 +1,14 @@
 #ifndef HIGHLIFERULE_H
 #define HIGHLIFERULE_H
 
-// Couche SERVICE — HighLifeRule
-// Rôle : Variante HighLife (B36/S23).
-//
-// À implémenter (voir diagramme de classes) :
-//   computeNextState(current, aliveNeighbours) override
+#include "Rule.h"
 
-class HighLifeRule {
-    // TODO
+// Couche SERVICE — HighLifeRule
+// Variante HighLife (B36/S23) : comme Conway, mais une cellule morte
+// naît aussi avec 6 voisines vivantes.
+class HighLifeRule : public Rule {
+public:
+    CellStatePtr computeNextState(const CellState& current, int aliveNeighbours) const override;
 };
 
 #endif // HIGHLIFERULE_H

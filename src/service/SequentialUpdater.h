@@ -1,14 +1,13 @@
 #ifndef SEQUENTIALUPDATER_H
 #define SEQUENTIALUPDATER_H
 
-// Couche SERVICE — SequentialUpdater
-// Rôle : Mise à jour cellule par cellule.
-//
-// À implémenter (voir diagramme de classes) :
-//   bool update(Grid& grid, const Rule& rule) override
+#include "GridUpdater.h"
 
-class SequentialUpdater {
-    // TODO
+// Couche SERVICE — SequentialUpdater
+// Mise à jour cellule par cellule, sur un seul thread.
+class SequentialUpdater : public GridUpdater {
+public:
+    bool update(Grid& grid, const Rule& rule) override;
 };
 
 #endif // SEQUENTIALUPDATER_H

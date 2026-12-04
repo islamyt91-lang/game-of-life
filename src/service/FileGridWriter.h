@@ -1,14 +1,14 @@
 #ifndef FILEGRIDWRITER_H
 #define FILEGRIDWRITER_H
 
-// Couche SERVICE — FileGridWriter
-// Rôle : Écrit une grille dans un fichier, même format que l'entrée.
-//
-// À implémenter (voir diagramme de classes) :
-//   void write(const Grid& grid, const std::string& path) const override
+#include "GridWriter.h"
 
-class FileGridWriter {
-    // TODO
+// Couche SERVICE — FileGridWriter
+// Écrit une grille dans un fichier, même format que l'entrée ("rows cols" puis 0/1).
+// Crée le dossier parent s'il n'existe pas (ex. "glider_out/").
+class FileGridWriter : public GridWriter {
+public:
+    void write(const Grid& grid, const std::string& path) const override;
 };
 
 #endif // FILEGRIDWRITER_H
