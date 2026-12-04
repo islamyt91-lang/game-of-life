@@ -9,6 +9,8 @@
 
 - day : 30/11/2026
     done with composant couche ( islam part ).
+- day : 04/12/2026
+    done with service couche ( anes part ).
 
 ## Architecture (3 couches)
 - `src/interface/` : Application, Config, Mode, View, ConsoleView, SfmlView
