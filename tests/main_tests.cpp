@@ -1,6 +1,7 @@
-// Lanceur des tests unitaires.
-// TODO : utiliser GameTester::runAll()
+// Lanceur des tests unitaires (make tests && ./run_tests)
+#include "GameTester.h"
 
 int main() {
-    return 0;
+    GameTester tester;
+    return tester.runAll() ? 0 : 1;
 }

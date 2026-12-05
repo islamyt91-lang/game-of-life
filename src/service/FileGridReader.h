@@ -1,6 +1,7 @@
 #ifndef FILEGRIDREADER_H
 #define FILEGRIDREADER_H
 
+<<<<<<< HEAD
 #include <memory>
 #include "GridReader.h"
 #include "Topology.h"
@@ -20,6 +21,13 @@ public:
 
 private:
     std::unique_ptr<Topology> topology;
+=======
+#include "GridReader.h"
+
+class FileGridReader : public GridReader {
+public:
+    Grid read(const std::string& path, std::unique_ptr<Topology> topology = nullptr) const override;
+>>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 };
 
-#endif // FILEGRIDREADER_H
+#endif

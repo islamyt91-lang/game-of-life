@@ -2,6 +2,10 @@
 #define RULE_H
 
 #include "CellState.h"
+<<<<<<< HEAD
+=======
+
+>>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 
 // Couche SERVICE — Rule
 // Règle abstraite : calcule le prochain état d'une cellule.
@@ -14,4 +18,4 @@ public:
     virtual CellStatePtr computeNextState(const CellState& current, int aliveNeighbours) const = 0;
 };
 
-#endif // RULE_H
+#endif

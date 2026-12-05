@@ -1,15 +1,14 @@
 #ifndef VIEW_H
 #define VIEW_H
 
-// Couche INTERFACE — View
-// Rôle : Vue abstraite : fait tourner un Game.
-//
-// À implémenter (voir diagramme de classes) :
-//   virtual ~View() = default;
-//   virtual void run(Game& game) = 0;
+#include "Game.h"
+
 
 class View {
-    // TODO
+public:
+    virtual ~View() = default;
+
+    virtual void run(Game& game) = 0;
 };
 
-#endif // VIEW_H
+#endif 

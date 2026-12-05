@@ -1,16 +1,23 @@
 #ifndef CONSOLEVIEW_H
 #define CONSOLEVIEW_H
 
-// Couche INTERFACE — ConsoleView
-// Rôle : Mode console : écrit chaque itération dans <nom>_out/.
-//
-// À implémenter (voir diagramme de classes) :
-//   - writer : std::unique_ptr<GridWriter>
-//   - outputDir : std::string
-//   void run(Game& game) override
+#include <memory>
+#include <string>
+#include "View.h"
+#include "GridWriter.h"
 
-class ConsoleView {
-    // TODO
+
+class ConsoleView : public View {
+public:
+    ConsoleView(std::unique_ptr<GridWriter> writer, std::string outputDir);
+
+    void run(Game& game) override;
+
+private:
+    std::unique_ptr<GridWriter> writer;
+    std::string outputDir;
+
+    std::string fileFor(int iteration) const;
 };
 
-#endif // CONSOLEVIEW_H
+#endif 

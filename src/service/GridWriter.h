@@ -3,6 +3,10 @@
 
 #include <string>
 #include "Grid.h"
+<<<<<<< HEAD
+=======
+
+>>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 
 // Couche SERVICE — GridWriter
 // Interface d'écriture d'une grille.
@@ -13,4 +17,4 @@ public:
     virtual void write(const Grid& grid, const std::string& path) const = 0;
 };
 
-#endif // GRIDWRITER_H
+#endif

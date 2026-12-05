@@ -1,6 +1,7 @@
 #include "SequentialUpdater.h"
 
 bool SequentialUpdater::update(Grid& grid, const Rule& rule) {
+<<<<<<< HEAD
     const int rows = grid.getRows();
     const int cols = grid.getCols();
 
@@ -23,4 +24,8 @@ bool SequentialUpdater::update(Grid& grid, const Rule& rule) {
         }
     }
     return changed;
+=======
+    computeRows(grid, rule, 0, grid.getRows());   
+    return applyRows(grid, 0, grid.getRows());    
+>>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 }
