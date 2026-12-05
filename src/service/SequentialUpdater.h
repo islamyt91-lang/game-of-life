@@ -3,14 +3,10 @@
 
 #include "GridUpdater.h"
 
-<<<<<<< HEAD
-// Couche SERVICE — SequentialUpdater
-// Mise à jour cellule par cellule, sur un seul thread.
-=======
->>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
+// Couche SERVICE — mise à jour classique, cellule par cellule, sur un seul thread.
 class SequentialUpdater : public GridUpdater {
 public:
     bool update(Grid& grid, const Rule& rule) override;
 };
 
-#endif 
+#endif // SEQUENTIALUPDATER_H

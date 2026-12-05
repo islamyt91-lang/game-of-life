@@ -3,31 +3,22 @@
 
 #include "Grid.h"
 #include "Rule.h"
-<<<<<<< HEAD
-=======
 
->>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
-
-// Couche SERVICE — GridUpdater
-// Stratégie abstraite de mise à jour de la grille (pattern Strategy).
-// Toute implémentation doit d'abord calculer le prochain état de TOUTES
-// les cellules, puis l'appliquer, pour ne pas fausser le voisinage.
+// Couche SERVICE — stratégie de mise à jour de la grille (une itération).
+// La mise à jour se fait en 2 phases :
+//   1) calculer le prochain état de TOUTES les cellules
+//   2) appliquer ces prochains états
 class GridUpdater {
 public:
     virtual ~GridUpdater() = default;
 
-<<<<<<< HEAD
-    // Retourne true si au moins une cellule a changé d'état.
-    virtual bool update(Grid& grid, const Rule& rule) = 0;
-=======
-    
+    // Retourne true si au moins une cellule a changé
     virtual bool update(Grid& grid, const Rule& rule) = 0;
 
 protected:
-    
+    // Outils communs aux filles : traitent les lignes [firstRow, lastRow[
     static void computeRows(Grid& grid, const Rule& rule, int firstRow, int lastRow);
     static bool applyRows(Grid& grid, int firstRow, int lastRow);
->>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 };
 
-#endif 
+#endif // GRIDUPDATER_H

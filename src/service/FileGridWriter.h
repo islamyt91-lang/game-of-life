@@ -3,16 +3,12 @@
 
 #include "GridWriter.h"
 
-<<<<<<< HEAD
-// Couche SERVICE — FileGridWriter
-// Écrit une grille dans un fichier, même format que l'entrée ("rows cols" puis 0/1).
+// Couche SERVICE — écrit une grille au même format que le fichier d'entrée
+// ("lignes colonnes" puis la matrice de 0 / 1).
 // Crée le dossier parent s'il n'existe pas (ex. "glider_out/").
-=======
-
->>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
 class FileGridWriter : public GridWriter {
 public:
     void write(const Grid& grid, const std::string& path) const override;
 };
 
-#endif 
+#endif // FILEGRIDWRITER_H

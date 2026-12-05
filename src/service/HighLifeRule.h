@@ -3,16 +3,12 @@
 
 #include "Rule.h"
 
-<<<<<<< HEAD
-// Couche SERVICE — HighLifeRule
-// Variante HighLife (B36/S23) : comme Conway, mais une cellule morte
-// naît aussi avec 6 voisines vivantes.
-=======
-
->>>>>>> 0d0de55 (Projet complet : interface console + SFML, service aligne, tests, exemples)
+// Couche SERVICE — variante HighLife (B36/S23) : comme Conway, mais une cellule
+// morte naît aussi avec 6 voisines. Montre qu'on peut changer de règle sans
+// toucher au reste du programme (principe ouvert/fermé).
 class HighLifeRule : public Rule {
 public:
     CellStatePtr computeNextState(const CellState& current, int aliveNeighbours) const override;
 };
 
-#endif 
+#endif // HIGHLIFERULE_H
